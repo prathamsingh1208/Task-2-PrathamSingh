@@ -2,7 +2,7 @@
 
 DecodeLabs AI Internship (Batch 2026) - Project 2
 
-**Name:** YOUR NAME HERE
+**Name:** PRATHAM SINGH
 
 ## About the project
 This project classifies iris flowers into three species (setosa, versicolor, virginica) from four measurements: sepal length, sepal width, petal length and petal width. I used the K-Nearest Neighbors (KNN) algorithm from scikit-learn.
