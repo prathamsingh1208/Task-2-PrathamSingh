@@ -4,7 +4,7 @@ Data Classification using KNN
 
 DecodeLabs AI Internship (Batch 2026) - Project 2
 
-Name: YOUR NAME HERE
+Name: PRATHAM SINGH
 
 About the project
 
